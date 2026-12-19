@@ -1,0 +1,95 @@
+SWARAJYA IAS ACADEMY — FULL WEBSITE PACKAGE
+===========================================
+
+PACKAGE CONTENTS
+- index.html: responsive public website, admission enquiry, student portal entry
+- styles.css: White + Gold responsive design
+- app.js: Firebase Authentication and Firestore app logic
+- firebase-config.js: Firebase web configuration and academy link settings
+- firestore.rules: starter Firestore security rules
+
+FEATURES INCLUDED
+PUBLIC WEBSITE
+- Home, courses (UPSC, KAS, PSI, PC, SSC, Banking, RRB)
+- About / academy approach
+- Faculty section (editable sample entries)
+- Latest notices display area
+- YouTube video embed
+- Swarajya Education App section
+- Kannada/English text switch for key navigation and hero content
+- Admission enquiry form with name, place, mobile, email, course, medium and message
+- Google Maps search link, WhatsApp contact and responsive mobile layout
+
+STUDENT PORTAL (Firebase required)
+- Student email/password registration and login
+- Student profile
+- Notices
+- Attendance records
+- Fee records and balance/status display
+
+ADMIN / STAFF PORTAL (Firebase required)
+- Staff/admin sign-in (role controlled)
+- View admission enquiries and mark as contacted
+- Publish academy notices
+- View registered student accounts
+
+IMPORTANT: CONNECT FIREBASE BEFORE USING LIVE FEATURES
+You previously created the Firebase project `Swarajyaias`, enabled Email/Password Authentication and created Firestore.
+
+1. Open Firebase Console: https://console.firebase.google.com/
+2. Select project: Swarajyaias.
+3. Go to Project settings > General > Your apps.
+4. If no Web App exists, add a Web App (</>) and register it.
+5. Copy the Firebase web app configuration.
+6. Open firebase-config.js and replace:
+   - PASTE_API_KEY
+   - PASTE_MESSAGING_SENDER_ID
+   - PASTE_APP_ID
+   Keep projectId as swarajyaias if that is the exact project ID shown in Firebase.
+7. In Firebase Console > Authentication > Sign-in method, enable Email/Password.
+8. In Firestore Database > Rules, paste the contents of firestore.rules and publish.
+9. Host this website using a web server/hosting service. ES modules do not work reliably by opening index.html directly as a file.
+
+CREATE FIRST ADMIN ACCOUNT
+1. In the deployed website, use Create Account to register your own academy email.
+2. In Firebase Console > Firestore Database > Data, open collection `users`.
+3. Open the document whose ID is your newly registered user's UID.
+4. Change the `role` field from `student` to `admin`.
+5. Sign out and sign in using Admin / Staff Login.
+6. For staff accounts, create their accounts first, then change their `role` to `staff`.
+Only assign admin/staff roles to trusted academy personnel.
+
+HOW TO ADD STUDENT DATA
+Firestore collections used:
+- users: document ID = Firebase Auth UID; fields include name, email, phone, role, course
+- admissions: created automatically from public enquiry form
+- notices: created from Admin > Manage Notices
+- attendance: add records with studentUid, date, subject, status
+- fees: add records with studentUid, course, total, paid, balance, status
+
+SECURITY / PRODUCTION NOTES
+- This package is a functional starter portal, not a complete production ERP.
+- The starter Firestore rules allow public admission enquiry creation. Add App Check, spam protection and server-side validation before high-volume public use.
+- Do not let users edit their own role. Only staff/admin should assign roles. The provided rules prevent normal users changing their role.
+- Admin role is assigned manually in Firebase Console for the first admin account.
+- Do not put Firebase service-account keys or private credentials in frontend files.
+- Payment gateway is NOT activated. To accept online payments, the academy must choose a provider (such as Razorpay) and configure its merchant account, API keys and server-side order verification. Never put secret payment keys in app.js.
+- UPI ID is blank in firebase-config.js until the academy verifies the official payment details.
+- SMS/OTP, WhatsApp Business API, live Android call sync, automatic receipts, batch timetable editor, tests/quiz engine, downloadable PDFs and CRM integration are not connected in this starter package.
+
+CUSTOMIZE BEFORE PUBLISHING
+- Replace sample faculty profiles and descriptions with approved details.
+- Add official Telegram and Instagram URLs in firebase-config.js.
+- Add the verified Play Store URL in academySettings.appUrl.
+- Confirm YouTube channel URL.
+- Confirm academy address and phone numbers.
+- Replace the text emblem with your official logo if desired.
+
+LOCAL PREVIEW / DEPLOYMENT
+Because app.js uses Firebase ES modules, run the site through a local web server or deploy it. Recommended simple deployment:
+- Upload the folder to Netlify or another static hosting service.
+- Publish the folder containing index.html, styles.css, app.js and firebase-config.js.
+- Add your deployed domain to Firebase Authentication > Settings > Authorized domains.
+- Test admission form, student registration, login, notices and admin permissions.
+
+Never share Firebase passwords or private payment credentials in chat.

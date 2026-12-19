@@ -1,0 +1,37 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function myProfile() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    function isStaff() {
+      return signedIn() && myProfile().role in ['admin', 'staff'];
+    }
+
+    match /users/{uid} {
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.role == 'student';
+      allow read: if signedIn() && (request.auth.uid == uid || isStaff());
+      allow update: if signedIn() && (request.auth.uid == uid || isStaff())
+        && (isStaff() || request.resource.data.role == resource.data.role);
+      allow delete: if isStaff();
+    }
+    match /admissions/{id} {
+      allow create: if true;
+      allow read, update, delete: if isStaff();
+    }
+    match /notices/{id} {
+      allow read: if signedIn();
+      allow create, update, delete: if isStaff();
+    }
+    match /attendance/{id} {
+      allow read: if signedIn() && (resource.data.studentUid == request.auth.uid || isStaff());
+      allow create, update, delete: if isStaff();
+    }
+    match /fees/{id} {
+      allow read: if signedIn() && (resource.data.studentUid == request.auth.uid || isStaff());
+      allow create, update, delete: if isStaff();
+    }
+  }
+}
