@@ -2,3 +2,62 @@
 @media(max-width:900px){nav{gap:12px}.hero-grid{gap:25px}.two-col{gap:45px}.admission-grid{gap:40px}.footer-grid{grid-template-columns:1.3fr 1fr 1fr}.footer-grid>div:last-child{grid-column:2}}
 @media(max-width:680px){.wrap{width:calc(100% - 34px)}.topline-inner span:last-child{display:none}.navrow{height:69px}.hamb{display:block}nav{display:none;position:absolute;top:69px;left:0;right:0;background:white;padding:20px 24px;box-shadow:0 12px 20px #0001;flex-direction:column;align-items:stretch}nav.open{display:flex}nav .btn{width:100%}.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:0}.hero h1{font-size:42px}.hero-copy>p{font-size:12px}.hero-art{height:325px;transform:scale(.88);margin:-4px -20px}.hero-ribbon{margin-top:25px}.ribbon-inner{justify-content:center;flex-wrap:wrap;font-size:8px;gap:10px 13px}.section{padding:62px 0}.course-grid{grid-template-columns:1fr 1fr;gap:10px}.course-card{padding:18px 14px}.course-card h3{font-size:21px}.course-card p{font-size:10px}.two-col,.updates-grid,.video-grid,.admission-grid{grid-template-columns:1fr;gap:30px}.why-art{height:320px}.art-panel{height:285px}.faculty-grid{grid-template-columns:1fr 1fr}.video-box{order:-1}.app-inner,.portal-intro,.admin-strip{align-items:flex-start;flex-direction:column}.app-cta{width:100%;min-width:0}.portal-preview{grid-template-columns:1fr 1fr}.portal-actions{width:100%}.portal-actions .btn{flex:1}.form-card{padding:23px 18px}.footer-grid{grid-template-columns:1fr 1fr;gap:25px 15px}.footer-grid>div:last-child{grid-column:auto}.copyright{flex-direction:column;gap:8px}.dash-layout{grid-template-columns:1fr}.dash-side{display:flex;overflow:auto;padding:8px}.dash-tab{white-space:nowrap;width:auto}.dash-content{padding:18px}.dash-cards{grid-template-columns:1fr 1fr}.dash-head{padding:12px}.dash-head .brand-seal{width:34px;height:34px}.data-table{min-width:580px}.dash-box{overflow:auto}}
 @media(max-width:380px){.course-grid{grid-template-columns:1fr}.hero h1{font-size:37px}.portal-preview{grid-template-columns:1fr}.faculty-grid{grid-template-columns:1fr 1fr}}
+
+/* Real academy branding and campus photography */
+.brand-logo{width:52px;height:52px;object-fit:contain;border-radius:8px;background:#fff}
+.brand-footer .brand-logo{width:50px;height:50px}
+.hero-building{height:410px;display:flex;align-items:center;justify-content:center;position:relative}
+.building-hero{width:100%;height:390px;object-fit:cover;object-position:center 38%;border:7px solid #fff;box-shadow:18px 20px 0 #b9985533,0 25px 60px #17120d25}
+.hero-building .float-note{right:-8px;bottom:18px}
+.photo-art{height:375px;position:relative;display:block}
+.photo-art img{width:100%;height:100%;object-fit:cover;object-position:center 38%;border:7px solid #fff;box-shadow:0 16px 38px #241b1018}
+.photo-art .art-stamp{right:-8px;bottom:18px}
+.campus-section{background:#fff}
+.campus-gallery{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}
+.campus-photo{margin:0;background:#f7f4ed;border:1px solid #eee8dc}
+.campus-photo img{display:block;width:100%;height:390px;object-fit:cover;object-position:center 35%}
+.campus-photo figcaption{padding:13px 16px;font-size:10px;font-weight:800;letter-spacing:.08em;color:#8b6828}
+.campus-note{background:#f8f6f0;padding:34px;display:flex;flex-direction:column;justify-content:center}
+.campus-note-icon{font-size:25px;color:#a17a2d}
+.campus-note h3{font:700 27px "Playfair Display";margin:12px 0}
+.campus-note p{font-size:12px;line-height:1.8;color:#777164}
+@media(max-width:680px){
+ .brand-logo{width:43px;height:43px}
+ .hero-building{height:330px;margin:0}
+ .building-hero{height:300px;width:100%;object-position:center 35%}
+ .photo-art{height:310px}
+ .campus-gallery{grid-template-columns:1fr;gap:12px}
+ .campus-photo img{height:360px}
+ .campus-note{padding:24px}
+}
+
+
+/* Official branding, campus image and social links */
+.brand-logo{width:52px;height:52px;object-fit:contain;border-radius:8px;background:#fff;flex:0 0 auto}
+.brand-footer .brand-logo{width:50px;height:50px}
+.hero-building{height:410px;display:flex;align-items:center;justify-content:center;position:relative}
+.building-hero{width:100%;height:390px;object-fit:cover;object-position:center 38%;border:7px solid #fff;box-shadow:18px 20px 0 #b9985533,0 25px 60px #17120d25}
+.hero-building .float-note{right:-8px;bottom:18px}
+.photo-art{height:375px;position:relative;display:block}
+.photo-art img{width:100%;height:100%;object-fit:cover;object-position:center 38%;border:7px solid #fff;box-shadow:0 16px 38px #241b1018}
+.photo-art .art-stamp{right:-8px;bottom:18px}
+.social-cards{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+.social-cards a{display:flex;flex-direction:column;gap:4px;padding:13px 16px;border:1px solid #e8e1d4;background:#fff;border-radius:10px;text-decoration:none;color:#172b43}
+.social-cards a b{font-size:14px}.social-cards a small{font-size:11px;color:#807766}
+.campus-section{background:#fff}.campus-gallery{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}
+.campus-photo{margin:0;background:#f7f4ed;border:1px solid #eee8dc}.campus-photo img{display:block;width:100%;height:390px;object-fit:cover;object-position:center 35%}
+.campus-photo figcaption{padding:13px 16px;font-size:10px;font-weight:800;letter-spacing:.08em;color:#8b6828}
+.campus-note{background:#f8f6f0;padding:34px;display:flex;flex-direction:column;justify-content:center}.campus-note-icon{font-size:25px;color:#a17a2d}
+.campus-note h3{font:700 27px "Playfair Display";margin:12px 0}.campus-note p{font-size:12px;line-height:1.8;color:#777164}
+@media(max-width:680px){.brand-logo{width:43px;height:43px}.hero-building{height:330px;margin:0}.building-hero{height:300px;width:100%;object-position:center 35%}.photo-art{height:310px}.campus-gallery{grid-template-columns:1fr;gap:12px}.campus-photo img{height:360px}.campus-note{padding:24px}}
+
+/* Expanded gallery with real academy photographs */
+.campus-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.campus-gallery-grid .campus-photo{min-width:0;overflow:hidden;border-radius:12px}
+.campus-gallery-grid .campus-photo img{width:100%;height:300px;object-fit:cover;display:block}
+.campus-gallery-grid .campus-photo-building img{object-position:center 35%}
+.campus-note-wide{margin-top:18px;display:block;border-radius:12px}
+@media(max-width:680px){
+ .campus-gallery-grid{grid-template-columns:1fr;gap:14px}
+ .campus-gallery-grid .campus-photo img{height:260px}
+}

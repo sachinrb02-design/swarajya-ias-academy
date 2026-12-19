@@ -1,0 +1,19 @@
+UPDATED SWARAJYA IAS ACADEMY WEBSITE — CLASSROOM GALLERY
+
+This package includes:
+- Your academy logo and building photograph
+- Three classroom/student photographs supplied by you
+- YouTube, Telegram, Instagram and Education App links
+- Responsive campus and classroom gallery
+
+Upload these files to the ROOT of your GitHub repository:
+1. index.html (replace existing)
+2. styles.css (replace existing)
+3. swarajya-logo.jpg (replace existing if needed)
+4. academy-building.jpg (replace existing if needed)
+5. classroom-kas-batch.jpg (new)
+6. classroom-students-1.jpg (new)
+7. classroom-students-2.jpg (new)
+
+Keep your existing app.js, firebase-config.js and firestore.rules files.
+The two promotional poster images supplied were not used as classroom photographs; the gallery uses the actual student/classroom photos.
