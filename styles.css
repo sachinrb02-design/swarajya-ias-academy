@@ -1,63 +1,80 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#28251f;background:#fff;font-family:"DM Sans",Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,calc(100% - 42px));margin:auto}.topline{background:#211e18;color:#e2d2ad;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.topline-inner{display:flex;justify-content:space-between;padding:9px 0}.site-header{position:sticky;top:0;z-index:30;background:#fff;box-shadow:0 4px 22px #211b100c}.navrow{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px}.brand-seal{width:43px;height:43px;border:1.5px solid #ad8537;border-radius:50%;display:grid;place-items:center;font:800 27px "Playfair Display";color:#9a742c}.brand b{display:block;letter-spacing:.17em;font-size:16px}.brand small{display:block;font-size:8px;letter-spacing:.2em;color:#a17c35;margin-top:4px}nav{display:flex;align-items:center;gap:22px;font-size:11px;font-weight:700;color:#5e584b}nav a:hover{color:#a17a2d}.btn{display:inline-flex;align-items:center;justify-content:center;background:#a17a2d;color:white;border:1px solid #a17a2d;padding:14px 20px;border-radius:3px;font-size:11px;font-weight:800;cursor:pointer;transition:.2s}.btn:hover{background:#80601f;transform:translateY(-1px)}.btn-outline{background:transparent;color:#8b6828;border-color:#c9b98f}.btn-small{padding:10px 13px;font-size:10px}.lang-btn{border:0;background:#f2ecdf;color:#846323;padding:9px 11px;border-radius:3px;font-weight:800;font-size:10px;cursor:pointer}.hamb{display:none;background:none;border:0;font-size:25px}.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#fbfaf6,#fff 65%,#f4eddf);padding:82px 0 0}.hero-ring{position:absolute;right:-150px;top:-170px;width:580px;height:580px;border:1px solid #d4bd8950;border-radius:50%;box-shadow:0 0 0 45px #d4bd8918,0 0 0 90px #d4bd890d}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:65px;min-height:420px;position:relative}.eyebrow{font-size:10px;letter-spacing:.19em;color:#9a742c;font-weight:800}.eyebrow i{display:inline-block;width:22px;height:2px;background:#b28a3e;vertical-align:middle;margin-right:8px}.hero h1,h2{font:700 clamp(39px,5vw,60px)/1.12 "Playfair Display",Georgia,serif;letter-spacing:-.035em;margin:18px 0}.hero h1 em,h2 em{font-style:normal;color:#a17a2d}.hero-copy>p,.muted{font-size:14px;line-height:1.85;color:#777164}.hero-copy>p{max-width:550px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0 22px}.hero-points{display:flex;gap:17px;flex-wrap:wrap;font-size:10px;color:#7d7667}.hero-art{height:390px;display:grid;place-items:center;position:relative}.hero-card{width:295px;height:325px;background:linear-gradient(145deg,#302b21,#17150f);color:#e5d4aa;padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;box-shadow:20px 22px 0 #b9985533,0 25px 60px #17120d30;z-index:2}.card-top,.exam-tags{width:100%;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.2em}.hero-monogram{width:155px;height:155px;border:2px solid #c8a65d;border-radius:50%;display:grid;place-items:center;font:900 100px "Playfair Display";color:#d8bb78;box-shadow:inset 0 0 0 9px #c8a65d22,inset 0 0 0 11px #c8a65d}.card-motto{font-size:8px;letter-spacing:.17em}.exam-tags{border-top:1px solid #c8a65d66;padding-top:12px}.float-note{position:absolute;right:-3px;bottom:30px;background:white;padding:15px 20px;box-shadow:0 12px 35px #0002;font-size:11px;color:#827b6d;z-index:3}.float-note b{font:700 20px "Playfair Display";color:#a17a2d}.hero-ribbon{margin-top:55px;border-block:1px solid #e8e0d0;background:#ffffffa8}.ribbon-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:16px 0;font-size:9px;letter-spacing:.15em;font-weight:800;color:#81775f}.ribbon-inner i{font-style:normal;color:#b18a3d}.section{padding:88px 0}.section-head{text-align:center;margin-bottom:42px}.section-head h2,.two-col h2,.updates h2,.video-grid h2,.admission h2,.portal h2{font-size:clamp(34px,4vw,46px);margin:13px 0}.section-head p{font-size:13px;color:#827c70}.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.course-card{border:1px solid #eee8dc;padding:25px;background:#fff;transition:.2s}.course-card:hover,.faculty-card:hover{transform:translateY(-4px);box-shadow:0 15px 35px #261b0e10;border-color:#d7c49b}.course-icon{font-size:25px;margin-bottom:17px}.course-card small{display:block;color:#a17a2d;font-size:9px;letter-spacing:.16em;font-weight:800}.course-card h3{font:700 25px "Playfair Display";margin:7px 0}.course-card p{font-size:11px;line-height:1.7;color:#7b7569;min-height:39px}.course-card a,.text-link{font-size:11px;font-weight:800;color:#9b742b}.section-soft{background:#f8f6f0}.two-col{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:center}.why-art{height:375px;position:relative;display:grid;place-items:center}.art-panel{width:280px;height:330px;background:#29251e;color:#e2d1a5;display:grid;place-items:center;position:relative;overflow:hidden}.art-panel:before{content:"";position:absolute;inset:15px;border:1px solid #bd9b57}.art-letter{position:absolute;font:900 270px "Playfair Display";color:#b18b43;opacity:.28}.art-panel div:last-child{position:relative;text-align:center;font:700 28px/1.35 "Playfair Display";letter-spacing:.1em}.art-panel b{color:#e4c67f}.art-stamp{position:absolute;right:5px;bottom:18px;background:#b18b43;color:white;padding:15px 19px;font-size:10px;letter-spacing:.12em;font-weight:800}.benefit-list{display:grid;gap:15px;margin-top:24px}.benefit-list>div{display:flex;gap:13px;align-items:center}.benefit-list>div>b{width:23px;height:23px;display:grid;place-items:center;border-radius:50%;background:#e9dfc9;color:#98722c}.benefit-list strong,.benefit-list small{display:block}.benefit-list strong{font-size:12px}.benefit-list small{font-size:10px;color:#817a6d;margin-top:4px}.faculty-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.faculty-card{border:1px solid #eee8dc;text-align:center;padding:25px 15px;transition:.2s}.faculty-avatar{width:70px;height:70px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:#f0e8d7;border:1px solid #d5bf8e;color:#98712a;font:700 22px "Playfair Display"}.faculty-card h3{font:700 18px "Playfair Display";margin:5px}.faculty-card small{color:#a17a2d;font-size:9px;font-weight:800;letter-spacing:.08em}.faculty-card p{font-size:10px;color:#827b70;line-height:1.6}.tiny{font-size:9px;color:#8c867a}.center{text-align:center}.updates-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}.notice-panel{background:white;border:1px solid #eee8dc;padding:25px}.notice-head{display:flex;justify-content:space-between;border-bottom:1px solid #eee8dc;padding-bottom:15px;font-size:13px}.live{font-size:8px;letter-spacing:.13em;color:#38865c;font-weight:800}.notice-item{display:flex;gap:15px;padding:18px 0;border-bottom:1px solid #f0ece4}.notice-item:last-child{border:0}.notice-date{min-width:65px;height:31px;display:grid;place-items:center;background:#f3eddf;color:#95702a;font-size:8px;font-weight:800}.notice-item b,.notice-item small{display:block}.notice-item b{font-size:12px}.notice-item small{font-size:10px;color:#827b70;margin-top:4px}.video-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}.video-grid p{max-width:400px}.video-box{aspect-ratio:16/9;background:#211e18;box-shadow:14px 14px 0 #eee6d5}.video-box iframe{width:100%;height:100%;border:0}.social-links{display:flex;gap:20px;margin-top:20px;font-size:11px;color:#9a742c;font-weight:800}.app-band{background:#29251e;color:#fff;padding:42px 0}.app-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.app-band .eyebrow{color:#d5b66f}.app-band h2{font-size:34px;margin:8px 0}.app-band h2 em{color:#d5b66f}.app-band p{font-size:12px;color:#c9c1b0}.app-cta{display:flex;align-items:center;gap:14px;padding:15px 19px;border:1px solid #9e8858;min-width:270px}.app-logo{width:43px;height:43px;border-radius:11px;background:#d5b66f;color:#29251e;display:grid;place-items:center;font:800 28px "Playfair Display"}.app-cta b,.app-cta small{display:block}.app-cta b{font-size:12px}.app-cta small{font-size:9px;color:#c8c0af;margin-top:4px}.admission-grid{display:grid;grid-template-columns:1fr .9fr;gap:85px;align-items:start}.contact-point{display:flex;gap:13px;margin-top:24px}.contact-point>span{width:38px;height:38px;border-radius:50%;background:#eee6d5;color:#98712b;display:grid;place-items:center}.contact-point small,.contact-point b{display:block}.contact-point small{font-size:9px;color:#98712b;font-weight:800;letter-spacing:.12em}.contact-point b{font-size:11px;margin-top:5px}.map-link{display:inline-block;color:#98712b;font-size:11px;font-weight:800;margin:20px 0}.form-card{padding:30px;background:white;border:1px solid #eee8dc;box-shadow:0 15px 40px #281c0d0b}.form-card h3{font:700 26px "Playfair Display";margin:0}.form-card>p{font-size:10px;color:#898274;margin:5px 0 20px}.form-card label,.modal label{display:block;font-size:10px;font-weight:800;margin:13px 0;color:#504a3e}.form-card input,.form-card select,.form-card textarea,.modal input{display:block;width:100%;padding:12px;margin-top:7px;border:1px solid #e6e0d4;background:#fdfcf9;border-radius:2px;font-size:11px;outline:none}.form-card input:focus,.form-card select:focus,.form-card textarea:focus,.modal input:focus{border-color:#b18a3d}.full{width:100%}.form-status{font-size:10px;line-height:1.6;color:#8a6929;margin-top:10px}.portal-intro{display:flex;justify-content:space-between;align-items:center;gap:30px}.portal-actions{display:flex;gap:10px;flex-wrap:wrap}.portal-preview{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:30px}.portal-tile{background:#fff;border:1px solid #eee8dc;padding:20px}.portal-tile span{display:block;color:#b08a3c;font-size:10px;font-weight:800}.portal-tile b,.portal-tile small{display:block}.portal-tile b{font:700 17px "Playfair Display";margin:12px 0 5px}.portal-tile small{font-size:9px;color:#817b70}.admin-access{padding:23px 0;background:#eee8da}.admin-strip{display:flex;justify-content:space-between;align-items:center;gap:20px}.admin-strip b,.admin-strip small{display:block}.admin-strip b{font:700 18px "Playfair Display"}.admin-strip small{font-size:10px;color:#777164;margin-top:5px}footer{background:#201d17;color:#d5cebf;padding:48px 0 0}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:35px;padding-bottom:40px}.brand-footer b{color:#fff}.brand-footer p,footer p{font-size:10px;line-height:1.8;color:#aaa291}.footer-grid h4{font-size:10px;color:#d4b66f;letter-spacing:.12em;margin:5px 0 15px}.footer-grid>div:not(:first-child) a{display:block;font-size:10px;color:#bdb5a6;margin:9px 0}.copyright{border-top:1px solid #ffffff1c;display:flex;justify-content:space-between;padding:17px 0;font-size:9px;color:#948d80}.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:25;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:#208b56;color:white;font-size:25px;box-shadow:0 8px 20px #0003}.modal-backdrop,.dashboard-backdrop{position:fixed;inset:0;background:#17140fd9;z-index:60;display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.show{display:flex}.modal{background:white;width:min(430px,100%);padding:30px;position:relative}.modal h2{font-size:31px;margin:12px 0}.modal-close{position:absolute;right:14px;top:9px;border:0;background:none;font-size:27px;cursor:pointer}.switch-auth{border:0;background:none;color:#98712b;font-size:10px;font-weight:800;margin-top:15px;cursor:pointer}.hidden{display:none!important}.dashboard-backdrop{display:flex;overflow:auto}.dashboard{width:min(1100px,100%);min-height:580px;background:#f8f7f3}.dash-head{display:flex;align-items:center;justify-content:space-between;padding:17px 24px;background:white;border-bottom:1px solid #eee}.dash-head>div:last-child{display:flex;align-items:center;gap:14px;font-size:11px}.dash-layout{display:grid;grid-template-columns:205px 1fr;min-height:510px}.dash-side{background:#29251e;padding:20px 12px}.dash-tab{display:block;width:100%;text-align:left;border:0;background:transparent;color:#d7cfbd;padding:13px;font-size:11px;cursor:pointer;border-radius:3px}.dash-tab.active,.dash-tab:hover{background:#a17a2d;color:#fff}.dash-content{padding:30px;overflow:auto}.dash-content h2{font-size:29px}.dash-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.dash-stat,.dash-box{background:white;border:1px solid #ece6da;padding:17px}.dash-stat small,.dash-stat b{display:block}.dash-stat small{font-size:9px;color:#877e6c}.dash-stat b{font:700 22px "Playfair Display";margin-top:7px}.dash-box{margin:14px 0}.dash-box h3{font:700 18px "Playfair Display";margin:0 0 12px}.dash-box input,.dash-box textarea,.dash-box select{padding:10px;border:1px solid #e5dfd3;width:100%;margin:5px 0 10px;font-size:11px}.dash-box button{margin:5px 5px 5px 0}.data-table{width:100%;border-collapse:collapse;font-size:10px;background:white}.data-table th,.data-table td{padding:10px;border-bottom:1px solid #eee;text-align:left;vertical-align:top}.data-table th{background:#f1ecdf;color:#6c5a34}.pill{display:inline-block;padding:4px 7px;background:#f1eadb;color:#8b6828;border-radius:10px;font-size:9px}.dash-empty{font-size:11px;color:#827b70;padding:12px 0}
-@media(max-width:900px){nav{gap:12px}.hero-grid{gap:25px}.two-col{gap:45px}.admission-grid{gap:40px}.footer-grid{grid-template-columns:1.3fr 1fr 1fr}.footer-grid>div:last-child{grid-column:2}}
-@media(max-width:680px){.wrap{width:calc(100% - 34px)}.topline-inner span:last-child{display:none}.navrow{height:69px}.hamb{display:block}nav{display:none;position:absolute;top:69px;left:0;right:0;background:white;padding:20px 24px;box-shadow:0 12px 20px #0001;flex-direction:column;align-items:stretch}nav.open{display:flex}nav .btn{width:100%}.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:0}.hero h1{font-size:42px}.hero-copy>p{font-size:12px}.hero-art{height:325px;transform:scale(.88);margin:-4px -20px}.hero-ribbon{margin-top:25px}.ribbon-inner{justify-content:center;flex-wrap:wrap;font-size:8px;gap:10px 13px}.section{padding:62px 0}.course-grid{grid-template-columns:1fr 1fr;gap:10px}.course-card{padding:18px 14px}.course-card h3{font-size:21px}.course-card p{font-size:10px}.two-col,.updates-grid,.video-grid,.admission-grid{grid-template-columns:1fr;gap:30px}.why-art{height:320px}.art-panel{height:285px}.faculty-grid{grid-template-columns:1fr 1fr}.video-box{order:-1}.app-inner,.portal-intro,.admin-strip{align-items:flex-start;flex-direction:column}.app-cta{width:100%;min-width:0}.portal-preview{grid-template-columns:1fr 1fr}.portal-actions{width:100%}.portal-actions .btn{flex:1}.form-card{padding:23px 18px}.footer-grid{grid-template-columns:1fr 1fr;gap:25px 15px}.footer-grid>div:last-child{grid-column:auto}.copyright{flex-direction:column;gap:8px}.dash-layout{grid-template-columns:1fr}.dash-side{display:flex;overflow:auto;padding:8px}.dash-tab{white-space:nowrap;width:auto}.dash-content{padding:18px}.dash-cards{grid-template-columns:1fr 1fr}.dash-head{padding:12px}.dash-head .brand-seal{width:34px;height:34px}.data-table{min-width:580px}.dash-box{overflow:auto}}
-@media(max-width:380px){.course-grid{grid-template-columns:1fr}.hero h1{font-size:37px}.portal-preview{grid-template-columns:1fr}.faculty-grid{grid-template-columns:1fr 1fr}}
-
-/* Real academy branding and campus photography */
-.brand-logo{width:52px;height:52px;object-fit:contain;border-radius:8px;background:#fff}
-.brand-footer .brand-logo{width:50px;height:50px}
-.hero-building{height:410px;display:flex;align-items:center;justify-content:center;position:relative}
-.building-hero{width:100%;height:390px;object-fit:cover;object-position:center 38%;border:7px solid #fff;box-shadow:18px 20px 0 #b9985533,0 25px 60px #17120d25}
-.hero-building .float-note{right:-8px;bottom:18px}
-.photo-art{height:375px;position:relative;display:block}
-.photo-art img{width:100%;height:100%;object-fit:cover;object-position:center 38%;border:7px solid #fff;box-shadow:0 16px 38px #241b1018}
-.photo-art .art-stamp{right:-8px;bottom:18px}
-.campus-section{background:#fff}
-.campus-gallery{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}
-.campus-photo{margin:0;background:#f7f4ed;border:1px solid #eee8dc}
-.campus-photo img{display:block;width:100%;height:390px;object-fit:cover;object-position:center 35%}
-.campus-photo figcaption{padding:13px 16px;font-size:10px;font-weight:800;letter-spacing:.08em;color:#8b6828}
-.campus-note{background:#f8f6f0;padding:34px;display:flex;flex-direction:column;justify-content:center}
-.campus-note-icon{font-size:25px;color:#a17a2d}
-.campus-note h3{font:700 27px "Playfair Display";margin:12px 0}
-.campus-note p{font-size:12px;line-height:1.8;color:#777164}
-@media(max-width:680px){
- .brand-logo{width:43px;height:43px}
- .hero-building{height:330px;margin:0}
- .building-hero{height:300px;width:100%;object-position:center 35%}
- .photo-art{height:310px}
- .campus-gallery{grid-template-columns:1fr;gap:12px}
- .campus-photo img{height:360px}
- .campus-note{padding:24px}
+/* SWARAJYA MOBILE DISPLAY FIX */
+img {
+  max-width: 100%;
 }
 
+header .brand img.brand-logo,
+footer .brand img.brand-logo,
+.dash-head .brand img.brand-logo {
+  width: 48px !important;
+  height: 48px !important;
+  max-width: 48px !important;
+  object-fit: contain !important;
+  flex: 0 0 48px !important;
+}
 
-/* Official branding, campus image and social links */
-.brand-logo{width:52px;height:52px;object-fit:contain;border-radius:8px;background:#fff;flex:0 0 auto}
-.brand-footer .brand-logo{width:50px;height:50px}
-.hero-building{height:410px;display:flex;align-items:center;justify-content:center;position:relative}
-.building-hero{width:100%;height:390px;object-fit:cover;object-position:center 38%;border:7px solid #fff;box-shadow:18px 20px 0 #b9985533,0 25px 60px #17120d25}
-.hero-building .float-note{right:-8px;bottom:18px}
-.photo-art{height:375px;position:relative;display:block}
-.photo-art img{width:100%;height:100%;object-fit:cover;object-position:center 38%;border:7px solid #fff;box-shadow:0 16px 38px #241b1018}
-.photo-art .art-stamp{right:-8px;bottom:18px}
-.social-cards{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
-.social-cards a{display:flex;flex-direction:column;gap:4px;padding:13px 16px;border:1px solid #e8e1d4;background:#fff;border-radius:10px;text-decoration:none;color:#172b43}
-.social-cards a b{font-size:14px}.social-cards a small{font-size:11px;color:#807766}
-.campus-section{background:#fff}.campus-gallery{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}
-.campus-photo{margin:0;background:#f7f4ed;border:1px solid #eee8dc}.campus-photo img{display:block;width:100%;height:390px;object-fit:cover;object-position:center 35%}
-.campus-photo figcaption{padding:13px 16px;font-size:10px;font-weight:800;letter-spacing:.08em;color:#8b6828}
-.campus-note{background:#f8f6f0;padding:34px;display:flex;flex-direction:column;justify-content:center}.campus-note-icon{font-size:25px;color:#a17a2d}
-.campus-note h3{font:700 27px "Playfair Display";margin:12px 0}.campus-note p{font-size:12px;line-height:1.8;color:#777164}
-@media(max-width:680px){.brand-logo{width:43px;height:43px}.hero-building{height:330px;margin:0}.building-hero{height:300px;width:100%;object-position:center 35%}.photo-art{height:310px}.campus-gallery{grid-template-columns:1fr;gap:12px}.campus-photo img{height:360px}.campus-note{padding:24px}}
+.hero-building {
+  width: 100%;
+  min-width: 0;
+  height: 380px;
+  overflow: hidden;
+}
 
-/* Expanded gallery with real academy photographs */
-.campus-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.campus-gallery-grid .campus-photo{min-width:0;overflow:hidden;border-radius:12px}
-.campus-gallery-grid .campus-photo img{width:100%;height:300px;object-fit:cover;display:block}
-.campus-gallery-grid .campus-photo-building img{object-position:center 35%}
-.campus-note-wide{margin-top:18px;display:block;border-radius:12px}
-@media(max-width:680px){
- .campus-gallery-grid{grid-template-columns:1fr;gap:14px}
- .campus-gallery-grid .campus-photo img{height:260px}
+.building-hero {
+  display: block;
+  width: 100% !important;
+  height: 360px !important;
+  object-fit: cover !important;
+}
+
+.campus-gallery-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.campus-gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+@media (max-width: 800px) {
+  .hero-grid,
+  .two-col,
+  .updates-grid,
+  .video-grid,
+  .admission-grid {
+    grid-template-columns: 1fr !important;
+    gap: 25px;
+  }
+
+  .hero-art {
+    height: 320px;
+    transform: none;
+    margin: 0;
+  }
+
+  .hero-building {
+    height: 320px;
+  }
+
+  .building-hero {
+    height: 300px !important;
+  }
+
+  .course-grid,
+  .faculty-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .campus-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .campus-gallery-grid img {
+    height: 250px;
+  }
 }
